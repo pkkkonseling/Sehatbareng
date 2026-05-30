@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Yuk Sehat Bareng!</title>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <img src="Logo pkk.png" alt="logo" class="logo">
+    <div class="brand">
+      <span class="title">Yuk Sehat</span>
+      <small>#SehatBersama</small>
+    </div>
+  </div>
+
+  <div class="hamburger">
+    ☰
+  </div>
+</nav>
+
+<br>
+  <div class="hero">
+    <div class="overlay">
+        <h1>Konsultasi Kesehatan</h1>
+        <div class="line"></div>
+        <p>Selamat datang di Website YukSehat!
+        Punya keluhan kesehatan?
+        Jangan ragu, langsung saja isi form konsultasi dibawah</p>
+    </div>
+</div>
+<div class="iklan-konsultasi">
+  <h2>💬 Konsultasi Kesehatan</h2>
+  <p>Konsultasi langsung dengan ahlinya, cepat & terpercaya</p>
+  <span class="harga">Mulai dari Rp10.000</span>
+  <br>
+  <button onclick="window.location.href='#konsultasi'">
+    Konsultasi Sekarang
+  </button>
+</div>
+  <br>
+  <form
+  action="https://formspree.io/f/mbdkpdlo"
+  method="POST"
+>
+  <label for="username">Nama Lengkap </label><br><input type="username" name="Nama Lengkap" 
+  <br>
+  <br>
+  <br>
+    <label for="age">Umur </label><br><input type="number" name="age" 
+    <br>
+    <br>
+    </p>
+    <label>Jenis Kelamin</label>
+
+<div class="radio-group">
+  <label>
+    <input type="radio" name="jk"> Laki-laki
+  </label>
+  <label>
+    <input type="radio" name="jk"> Perempuan
+  </label>
+</div>
+      <br>
+      <br>
+      <label for="text">Nomor Whatsapp </label><br><input type="number" name="Whatsapp"
+      <br>
+      <br>
+      <br>
+      <label>Apa keluhan yang kamu alami</label>
+      <br>
+<textarea 
+  name="keluhan" 
+  placeholder="Tulis keluhan di sini..."
+  rows="5" cols="50"
+></textarea>
+      <br>
+      <br>
+      <label>Sejak kapan anda merasakan keluhan tersebut?</label>
+      <br>
+<textarea 
+  name="kapan" 
+  placeholder="Tulis disini..."
+  rows="5" cols="50"
+></textarea>
+     <br>
+     <br>
+     <label>Pertanyaan untuk konsultan mengenai keluhan anda</label>
+     <br>
+<textarea 
+  name="pertanyaan" 
+  placeholder="Tulis keluhan di sini..."
+  rows="10" cols="50"
+></textarea>
+     <br>
+     <h3>Pembayaran</h3>
+<p>Biaya konsultasi: Rp10.000</p>
+
+<div class="payment">
+  <div class="item">
+    <img src="logo-dana.png">
+    <span>082292346853 A/N RAHMAT RAMADANI SAPUTRA</span>
+  </div>
+
+  <div class="item">
+    <img src="logo-ovo.png">
+    <span>082292346853</span>
+  </div>
+
+  <div class="item">
+    <img src="logo-gopay.png">
+    <span>082292346853 A/N rrrr</span>
+  </div>
+</div>
+
+<p>Terima kasih sudah mengisi form diatas. Silahkan menunggu jawaban keluahan Anda dari kami dengan waktu 1x24 jam melalui Whatsapp dan Email yang sudah di cantumkan Anda pada form diatas. </p>
+ <a href="#modalBayar">Lihat Cara Pembayaran</a><br><br>
+ <button type="submit">Kirim</button>
+<br>
+  </form>
+  <p class="note">
+        *Terima kasih sudah mengisi dengan jujur.untuk menjawabnya, kami akan menghubungi anda melalui whatsapp.
+    </p>
+</div>
+  <div id="modalBayar" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">&times;</a>
+    <h3>Cara Pembayaran</h3>
+    <ol>
+      <li>Transfer ke DANA / OVO / GoPay</li>
+      <li>Simpan bukti pembayaran</li>
+      <li>Kirim bukti Transfer Ke Nomer Whatsapp "082292346853</li>
+      <li>Klik kirim</li>
+      <li>Jika sudah mengtransfer dan mengirim bukti pembayaran nanti kami akan meresponnya</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>
